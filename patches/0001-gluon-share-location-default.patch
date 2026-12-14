@@ -1,0 +1,11 @@
+diff --git a/package/gluon-node-info/files/etc/config/gluon-node-info b/package/gluon-node-info/files/etc/config/gluon-node-info
+index 8f6f472..70026b5 100644
+--- a/package/gluon-node-info/files/etc/config/gluon-node-info
++++ b/package/gluon-node-info/files/etc/config/gluon-node-info
+@@ -1,5 +1,5 @@
+ config location
+-	option share_location '0'
++	option share_location '1'
+ 
+ config owner
+ 
